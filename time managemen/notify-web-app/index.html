@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notify Web App</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons (using Lucide CDN for simplicity in raw HTML) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">
+                    <i data-lucide="bell-ring" size="20"></i>
+                </div>
+                <span>Notify</span>
+            </div>
+
+            <ul class="nav-menu">
+                <li class="nav-item active">
+                    <i data-lucide="layout-dashboard" class="nav-icon"></i>
+                    <span>Dashboard</span>
+                </li>
+                <li class="nav-item">
+                    <i data-lucide="calendar-clock" class="nav-icon"></i>
+                    <span>Schedule</span>
+                </li>
+                <li class="nav-item">
+                    <i data-lucide="mail-plus" class="nav-icon"></i>
+                    <span>Assignments</span>
+                </li>
+                <li class="nav-item">
+                    <i data-lucide="users" class="nav-icon"></i>
+                    <span>Team</span>
+                </li>
+                <li class="nav-item">
+                    <i data-lucide="settings" class="nav-icon"></i>
+                    <span>Settings</span>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <div class="header-title">
+                    <h1>Dashboard</h1>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-icon">
+                        <i data-lucide="search"></i>
+                    </button>
+                    <button class="btn-icon">
+                        <i data-lucide="bell"></i>
+                    </button>
+                    <div class="user-profile">
+                        <div class="avatar">DA</div>
+                        <span style="font-weight: 500; font-size: 0.875rem;">Daniyal A.</span>
+                        <i data-lucide="chevron-down" size="16"></i>
+                    </div>
+                </div>
+            </header>
+
+            <div class="scrollable-content">
+                <div class="dashboard-grid">
+                    <!-- Stats Row -->
+                    <div class="card stat-card animate-fade-in" style="animation-delay: 0.1s;">
+                        <span class="stat-label">Total Reminders</span>
+                        <span class="stat-value">24</span>
+                    </div>
+                    <div class="card stat-card animate-fade-in" style="animation-delay: 0.2s;">
+                        <span class="stat-label">Emails Pending</span>
+                        <span class="stat-value">7</span>
+                    </div>
+                    <div class="card stat-card animate-fade-in" style="animation-delay: 0.3s;">
+                        <span class="stat-label">Completed Today</span>
+                        <span class="stat-value">12</span>
+                    </div>
+
+                    <!-- Upcoming Reminders -->
+                    <div class="card col-span-2 animate-fade-in" style="animation-delay: 0.4s;">
+                        <div class="card-header">
+                            <h2 class="card-title">Upcoming Reminders</h2>
+                            <button class="btn-primary">
+                                <i data-lucide="plus" size="16"></i>
+                                New Reminder
+                            </button>
+                        </div>
+                        <div class="reminder-list">
+                            <div class="reminder-item">
+                                <div class="reminder-time">10:00 AM</div>
+                                <div class="reminder-content">
+                                    <div class="reminder-title">Team Standup</div>
+                                    <div class="reminder-desc">Weekly sync with the design team</div>
+                                </div>
+                                <button class="btn-icon"><i data-lucide="more-horizontal" size="16"></i></button>
+                            </div>
+                            <div class="reminder-item">
+                                <div class="reminder-time">02:30 PM</div>
+                                <div class="reminder-content">
+                                    <div class="reminder-title">Client Call - Project Alpha</div>
+                                    <div class="reminder-desc">Reviewing final mockups</div>
+                                </div>
+                                <button class="btn-icon"><i data-lucide="more-horizontal" size="16"></i></button>
+                            </div>
+                            <div class="reminder-item">
+                                <div class="reminder-time">05:00 PM</div>
+                                <div class="reminder-content">
+                                    <div class="reminder-title">Submit Report</div>
+                                    <div class="reminder-desc">End of day status report</div>
+                                </div>
+                                <button class="btn-icon"><i data-lucide="more-horizontal" size="16"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Email Assignments -->
+                    <div class="card animate-fade-in" style="animation-delay: 0.5s;">
+                        <div class="card-header">
+                            <h2 class="card-title">Email Assignments</h2>
+                        </div>
+                        <div class="email-list">
+                            <div class="email-item">
+                                <div class="email-info">
+                                    <div class="avatar"
+                                        style="background-color: #ffecd2; color: #d97706; width: 32px; height: 32px; font-size: 0.75rem;">
+                                        JS</div>
+                                    <div>
+                                        <div style="font-weight: 500; font-size: 0.875rem;">John Smith</div>
+                                        <div style="font-size: 0.75rem; color: var(--text-muted);">Campaign Q1</div>
+                                    </div>
+                                </div>
+                                <span class="email-status status-pending">Pending</span>
+                            </div>
+                            <div class="email-item">
+                                <div class="email-info">
+                                    <div class="avatar"
+                                        style="background-color: #d1fae5; color: #059669; width: 32px; height: 32px; font-size: 0.75rem;">
+                                        AL</div>
+                                    <div>
+                                        <div style="font-weight: 500; font-size: 0.875rem;">Alice Lee</div>
+                                        <div style="font-size: 0.75rem; color: var(--text-muted);">Welcome Pack</div>
+                                    </div>
+                                </div>
+                                <span class="email-status status-sent">Sent</span>
+                            </div>
+                            <div class="email-item">
+                                <div class="email-info">
+                                    <div class="avatar"
+                                        style="background-color: #e0e7ff; color: #4338ca; width: 32px; height: 32px; font-size: 0.75rem;">
+                                        MK</div>
+                                    <div>
+                                        <div style="font-weight: 500; font-size: 0.875rem;">Mike K.</div>
+                                        <div style="font-size: 0.75rem; color: var(--text-muted);">Invoice #402</div>
+                                    </div>
+                                </div>
+                                <span class="email-status status-pending">Pending</span>
+                            </div>
+                        </div>
+                        <div style="margin-top: 1rem; text-align: center;">
+                            <button class="btn-icon"
+                                style="width: 100%; border-radius: var(--radius-md); font-size: 0.875rem;">View
+                                All</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-copyright">
+            &copy; 2026 Notify App. All rights reserved.
+        </div>
+        <div class="footer-links">
+            <a href="#" class="footer-link">Privacy Policy</a>
+            <a href="#" class="footer-link">Terms of Service</a>
+            <a href="#" class="footer-link">Help Center</a>
+            <a href="#" class="footer-link">Contact Support</a>
+        </div>
+    </footer>
+    </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
